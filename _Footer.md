@@ -15,10 +15,16 @@ Cadastro do cliente para o inicio da compra dos ingressos do evento.
 
 ![](https://github.com/Danibart54/TG2--Modelagem/blob/402b8d8888d03a3ce63751aa355e4eb00be47504/FRAME1.png)
 
+Nessa tela, o cliente pode realizar login de sua conta (já criada) preenchendo os campos de e-mail ou telefone e senha.
+
 ![](https://github.com/Danibart54/TG2--Modelagem/blob/402b8d8888d03a3ce63751aa355e4eb00be47504/FRAME3.png)
 
 ![](https://github.com/Danibart54/TG2--Modelagem/blob/402b8d8888d03a3ce63751aa355e4eb00be47504/FRAME4.png)
 
+A página inicial é composta por: uma lupa para pesquisar os shows e eventos em específico, um campo de home, notícias, uma parte de contatos (para contactar o suporte em caso de dúvidas) e uma aba de filtro (onde podemos navegar entre shows dentre nossas preferências). Os eventos estão dispostos logo abaixo com uma imagem ilustrativa juntamente com a data. Essa página tem como principal propósito expor os eventos disponíveis ao cliente.
+
 ![](https://github.com/Danibart54/TG2--Modelagem/blob/402b8d8888d03a3ce63751aa355e4eb00be47504/FRAME5.png)
+
+Ao selecionar um evento, o cliente pode obter mais informações sobre o show, como: data, hora, local e tipos de preço (inteira, meia e VIP).
 
 ![](https://github.com/Danibart54/TG2--Modelagem/blob/402b8d8888d03a3ce63751aa355e4eb00be47504/FRAME6.png)
