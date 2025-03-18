@@ -1,3 +1,3 @@
 # Modelo de domínio
 
-![](https://github.com/Danibart54/TG2--Modelagem/blob/353dc6c64bb7084a3df088b80790ceed2313c07a/modelo.jpg)
+![](https://github.com/Danibart54/TG2--Modelagem/blob/dae350bc6f2fc6c0ba35b8ca263e77451422fa77/modelo.png)
