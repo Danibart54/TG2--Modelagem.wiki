@@ -10,6 +10,6 @@ Caso a compra seja feita e efetivada pelo cliente, ele receberá o número da su
 Os relacionamentos do gestor de vendas foram definidos a partir do gestor de analises, pois o caso de uso não havia e nem mostrava esse relacionamento
 As partes descritas pela classe de uso foram a identificação dos atores: cliente e gestor.
 
-![](https://github.com/Danibart54/TG2--Modelagem/blob/e41a308cdfc0d176f320b8b1018b28cde584bd19/page1.png)
+
 
 Cadastro do cliente para o inicio da compra dos ingressos do evento.
