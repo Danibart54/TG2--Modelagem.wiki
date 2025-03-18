@@ -20,3 +20,5 @@ Cadastro do cliente para o inicio da compra dos ingressos do evento.
 ![](https://github.com/Danibart54/TG2--Modelagem/blob/402b8d8888d03a3ce63751aa355e4eb00be47504/FRAME4.png)
 
 ![](https://github.com/Danibart54/TG2--Modelagem/blob/402b8d8888d03a3ce63751aa355e4eb00be47504/FRAME5.png)
+
+![](https://github.com/Danibart54/TG2--Modelagem/blob/402b8d8888d03a3ce63751aa355e4eb00be47504/FRAME6.png)
