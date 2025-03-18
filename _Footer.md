@@ -8,4 +8,4 @@ Nosso diagrama se inicia pelo cadastro do cliente, se identificando e fazendo se
 Logo em seguida ele será direcionado a página principal da nossa loja virtual, onde poderá acessar o catalogo de eventos, no qual ele consegue ver os eventos que estão disponíveis para venda e comprar caso se interesse pelo mesmo. No catalogo estarão disponíveis todas as informações sobre o evento, como data e hora, preço do ingresso e local do evento, tudo isso gerenciado pelo gestor de eventos, que também é identificado na hora da compra, para segurança e conforto pessoal do cliente.
 Caso a compra seja feita e efetivada pelo cliente, ele receberá o número da sua compra e a sua nota fiscal comprovando a compra.
 Os relacionamentos do gestor de vendas foram definidos a partir do gestor de analises, pois o caso de uso não havia e nem mostrava esse relacionamento
-As partes descritas pela classe de uso foram a identificação dos atores: cliente e gestor
+As partes descritas pela classe de uso foram a identificação dos atores: cliente e gestor.
